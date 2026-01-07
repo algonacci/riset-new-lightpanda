@@ -1,0 +1,28 @@
+{
+  "name": "riset-new-lightpanda",
+  "type": "module",
+  "version": "1.0.0",
+  "description": "sesuai namanya",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/algonacci/riset-new-lightpanda.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/algonacci/riset-new-lightpanda/issues"
+  },
+  "homepage": "https://github.com/algonacci/riset-new-lightpanda#readme",
+  "dependencies": {
+    "@lightpanda/browser": "^1.0.1",
+    "@tavily/core": "^0.6.4",
+    "playwright": "^1.57.0",
+    "puppeteer": "^24.34.0",
+    "puppeteer-core": "^24.34.0"
+  }
+}
